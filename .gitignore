@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+ckpt2_*.pkl
+ckpt_*.pkl
+results.npz
+states.npz
+stage_a.npz
+working_layer.npz
+dphi.npy
+run.log
+model.pkl
