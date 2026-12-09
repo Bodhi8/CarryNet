@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carrynet"
+version = "0.1.0"
+description = "CARRY-Net: structure-informed neural model of storable-commodity futures curves with no-arbitrage by construction"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{name = "Brian Curry"}]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.7"]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://vector1.ai"
+Repository = "https://github.com/Bodhi8/CarryNet"
+
+[tool.setuptools]
+py-modules = ["nanograd", "datagen", "carry2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

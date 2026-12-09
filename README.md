@@ -30,6 +30,19 @@ experiment: < 10 min on one CPU core.
 - `metrics.json`        — final experiment metrics
 - `fig1..fig4 *.png`    — figures
 
+## Install and test
+
+```bash
+pip install "git+https://github.com/Bodhi8/CarryNet"     # numpy only
+pip install -e ".[dev]" && pytest                         # from a checkout
+```
+
+The tests check the two properties the paper proves by construction, on random inputs:
+every decoded curve stays within the cash-and-carry bound (Proposition 2), and the
+Working layer is decreasing and convex in inventory (Proposition 1). They also check the
+autodiff engine against finite differences and that the synthetic market is reproducible
+from its seed. CI runs them on Python 3.10 to 3.13.
+
 ## Reproduce
 ```bash
 pip install -r requirements.txt   # just numpy + matplotlib
